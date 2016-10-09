@@ -1,0 +1,3 @@
+Welcome to the bold wiki!
+
+...coming soon...
