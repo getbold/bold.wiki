@@ -1,3 +1,1 @@
-Welcome to the bold wiki!
-
-...coming soon...
+# Welcome to the **BOLD** wiki!
